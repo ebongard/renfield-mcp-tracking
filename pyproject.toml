@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "renfield-mcp-tracking"
+version = "1.0.0"
+description = "Multi-carrier parcel tracking MCP server — direct carrier APIs (DHL/Deutsche Post, UPS, FedEx) plus link-only adapters for DPD/Hermes/GLS. No third-party aggregator."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.1.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+renfield-mcp-tracking = "renfield_mcp_tracking.server:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["renfield_mcp_tracking*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
