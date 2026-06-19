@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ebongard-renfield-mcp-tracking-badge.png)](https://mseep.ai/app/ebongard-renfield-mcp-tracking)
+
 # renfield-mcp-tracking
 
 Multi-carrier parcel-tracking MCP server for [Renfield](https://github.com/ebongard/renfield).
